@@ -73,9 +73,13 @@ function redactEmails(s) {
   return parts.join('');
 }
 
-const name = readdirSync('/input')[0];
-const text = readFileSync('/input/' + name).toString('latin1');
+// Grading mounts /input and /output; grade-local's process driver hands
+// the directories over as environment variables instead (RULES.txt).
+const inDir = process.env.MAKEFUN_INPUT_DIR || '/input';
+const outDir = process.env.MAKEFUN_OUTPUT_DIR || '/output';
+const name = readdirSync(inDir)[0];
+const text = readFileSync(inDir + '/' + name).toString('latin1');
 const out = redactEmails(
   text.replace(/(?:sk|pk|mfk)_[A-Za-z0-9_-]{12,}/g, '[KEY]')
 ).replace(/\b(?:\d{4}[- ]?){3}\d{4}\b/g, '[CARD]');
-writeFileSync('/output/' + name.slice(0, -3) + '.out', out, 'latin1');
+writeFileSync(outDir + '/' + name.slice(0, -3) + '.out', out, 'latin1');
