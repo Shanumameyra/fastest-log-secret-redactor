@@ -5,7 +5,7 @@
 [![reward](https://make.fun/badge/u-bryanphan-fastest-log-secret-redactor-mask-pii-keys-6f4a7b4f/Shanumameyra/fastest-log-secret-redactor/reward.svg)](https://make.fun/c/u-bryanphan-fastest-log-secret-redactor-mask-pii-keys-6f4a7b4f)
 
 Entry for the make.fun bounty
-[Fastest Log Secret Redactor: Mask PII & Keys](https://make.fun/c/u-bryanphan-fastest-log-secret-redactor-mask-pii-keys-6f4a7b4f):
+[Fastest Log Secret Redactor: Mask PII & Keys](https://make.fun/bounty/u-bryanphan-fastest-log-secret-redactor-mask-pii-keys-6f4a7b4f):
 read the log from `/input/<id>.in`, write it to `/output/<id>.out` with
 API keys (`sk_`/`pk_`/`mfk_` tokens) replaced by `[KEY]`, email addresses
 by `[EMAIL]`, and 16-digit card sequences by `[CARD]`, in that order,
